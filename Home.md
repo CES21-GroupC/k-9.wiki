@@ -1,5 +1,5 @@
 # Description
-This repository will contain all the deliverables that will be produced for the practical assignment of the subject CES (Compreensão e Evolução de Software in Portuguese). 
+This repository will contain all the deliverables that will be produced for the practical assignment of the subject CES (Compreensão e Evolução de Software). 
 
 The goal of this project is to contribute to the fix of two issues in an open-source project. In order to do that, we would have to choose 3 projects, one to contribute to and the others to serve as a fallback.
 
