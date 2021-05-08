@@ -8,7 +8,7 @@ The chosen projects were:
 2. [React](https://github.com/reactjs/reactjs.org/issues)
 3. [K-9](https://github.com/k9mail/k-9/issues)
 
-After starting with some FreeCodeCamp issues and after spending a lot of time we reach the conclusion that the issues to be solved were beyond our knowledge and time restrictions. The same thing happened with React. Finally, we decided to start working on the K-9 issues and were able to solve two of them.
+After starting with some FreeCodeCamp issues and after spending a lot of time we reached the conclusion that the issues to be solved were beyond our knowledge and time restrictions. The same thing happened with React. Finally, we decided to start working on the K-9 issues and were able to solve two of them.
 
 # Deliverables
 
