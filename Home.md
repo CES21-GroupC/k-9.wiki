@@ -12,7 +12,7 @@ After starting with some FreeCodeCamp issues and after spending a lot of time we
 
 # Deliverables
 
-## 1st Delivery - [Project Description]
+## 1st Delivery - [Project Description](https://github.com/CES21-GroupC/k-9/wiki/Project-Description)
 
 ## 2nd Delivery - Fix two issues and document each one of them.
 1.[Issue 1]()
