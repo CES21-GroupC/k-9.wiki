@@ -11,5 +11,6 @@ This project is somehow important because it makes it easy to go through large v
 K-9 is an android application that was built mainly in Java and Kotlin.
  
 ## Is the project in a development phase or maintenance/evolution phase?
-We consider that this project is currently in the maintenance/evolution phase, as a deployed version of the application is already available at https://play.google.com/store/apps/details?id=com.fsck.k9&hl=pt_PT&gl=US. At this point, only bugs are being solved and new features are being developed.
+We consider that this project is currently in the maintenance/evolution phase, as a deployed version of the application is already available at [	
+K-9 Mail](https://play.google.com/store/apps/details?id=com.fsck.k9&hl=pt_PT&gl=US). At this point, only bugs are being solved and new features are being developed.
 
