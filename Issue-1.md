@@ -1,14 +1,22 @@
 # Issue
 ## Copy the title of a mail [#4919](https://github.com/k9mail/k-9/issues/4919) 
 The issue chosen to be fixed is available in the following link https://github.com/k9mail/k-9/issues/4919 and the title of the issue is “Copy the title of a mail”. The goal of this issue is to implement a feature to copy to the clipboard, the subject of an email (from headers email) by long pressing on it.
+
+
 Currently, the k9 app has a long press feature in the headers email that copies to the smartphone clipboard the content of what the user clicks on. At the moment the gives the possibility to only copy the email address “From”, the email address (or addresses) “To” and “cc” addresses (if there are any) to the clipboard. So this issue intends to give the user another possibility beyond the current options to copy that is the possibility to also copy the email’s subject.
 
 # Requirements. 
 * As a user, I want to be able to copy an email subject from my received emails so that I can use it to paste it elsewhere.
 * As a user, I want to be able to copy an email subject from my sent emails so that I can use it to paste it elsewhere.
 
+
+
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces1.png)
+
+
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces2.png)
+
+
 
 In the figures above we can observe that when we long press the subject headers, a toast informs the user that the current subject content was copy to the clipboard’s smartphone and is available to the user to paste.
 
