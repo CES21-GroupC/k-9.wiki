@@ -1,6 +1,6 @@
 # Copy the title of a mail [#4919](https://github.com/k9mail/k-9/issues/4919) 
 ## Issue Description
-The issue chosen to be fixed is available in the following link https://github.com/k9mail/k-9/issues/4919 and the goal of the issue is to be able to “Copy the title of a mail”. The goal of this issue is to implement a feature to copy to the clipboard, the subject of an email (from headers email) by long pressing on it.
+The issue chosen to be fixed is available in the following (link)[https://github.com/k9mail/k-9/issues/4919] and the goal of the issue is for the user to be able to “Copy the title of a mail”. To achieve the goal of this issue, we need to implement a feature to copy to the clipboard, the subject of an email (from headers email) by long pressing on it.
 
 
 Currently, the k9 app has a long press feature in the headers email that copies to the smartphone clipboard the content of what the user clicks on. At the moment the gives the possibility to only copy the email address “From”, the email address (or addresses) “To” and “cc” addresses (if there are any) to the clipboard. So this issue intends to give the user another possibility beyond the current options to copy that is the possibility to also copy the email’s subject.
@@ -18,21 +18,19 @@ Currently, the k9 app has a long press feature in the headers email that copies 
 
 
 
-In the figures above we can observe that when we long press the subject headers, a toast informs the user that the current subject content was copy to the clipboard’s smartphone and is available to the user to paste.
-
-The changes to the source code in order to implement this feature was applied in the one file called MessageHeader.java. The path to finding this file is the following “\app\ui\legacy\src\main\java\com\fsck\k9\view”.
+In the figures above we can observe that when we long-press the subject headers, a toast informs the user that the current subject content was copy to the clipboard’s smartphone and is available to the user to paste.
 
 
 ## Source code files/Fix source code 
-The changes to the source code in order to implement this feature was applied in the one file called MessageHeader.java. The path to finding this file is the following “\app\ui\legacy\src\main\java\com\fsck\k9\view”.
+The changes to the source code to implement this feature were applied in the one file called MessageHeader.java. The path to finding this file is the following “\app\ui\legacy\src\main\java\com\fsck\k9\view”.
 
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces3.png)
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces4.png)
 
-In the method onFinishInflate(), we can observe that there are already listeners for ‘Long Click’ for the other information present in an email’s header. So, another listener was added to this method in order to listen for the subject content. In the method that the listener overrides called onLongClick it was added another if statement. This if has a condition that is triggered when the long click happens in the R.id.subject that corresponds to the subject header on the layout XML. Within this if condition there is a call to another method (onAddSubjectToClipboard) with the subject content has a parameter of the function call. This method onAddSubjectToClipboard what thas is that set the subject text (received as a parameter) to be available on the smartphone’s clipboard. Also, there is a toast that becomes visible to the user with another method call to the method createMessageForSubject that basically appends the subject content to an informative message. 
+In the method onFinishInflate(), we can observe that there are already listeners for ‘Long Click’ for the other information present in an email’s header. So, another listener was added to this method in order to listen for the subject content. In the method that the listener overrides called onLongClick it was added another if statement. This if has a condition that is triggered when the long click happens in the R.id.subject that corresponds to the subject header on the layout XML. Within the if condition there is a call to another method (onAddSubjectToClipboard) with the subject content has a parameter of the function call. This method onAddSubjectToClipboard what thas is that set the subject text (received as a parameter) to be available on the smartphone’s clipboard. Also, there is a toast that becomes visible to the user with another method call to the method createMessageForSubject that basically appends the subject content to an informative message. 
 
 ## Design of the fix
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/UseCaseDiagram.png)
 
 ## Submit the fix
-Submit the fix to the project as a pull-request, or a patch, depending on how it is supposed to submit fixes in your project.
+-Falta
