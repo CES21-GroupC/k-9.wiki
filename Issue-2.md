@@ -5,7 +5,9 @@ The issue chosen to be fixed is available in the following [link](https://github
 ## Requirements. 
 * As a user, I want to be able to confirm before sending a new email so that I don't send the email by mistake.
 * As a user, I want to be able to confirm before responding to an email so that I don't send the email by mistake.
-![Screenshot_1620696647](https://user-images.githubusercontent.com/52453479/117744867-5b376300-b201-11eb-9cc3-3f02beda8e08.png)
+![Screenshot_1620696647](https://user-images.githubusercontent.com/52453479/117745047-a5204900-b201-11eb-80a6-27c126f69099.png)
+![Screenshot_1620696652](https://user-images.githubusercontent.com/52453479/117745050-a6517600-b201-11eb-8d9e-7c2ff0628775.png)
+
 
 # Source code files. 
 List the names of the files and code fragments, directly and indirectly, involved with the issue.
