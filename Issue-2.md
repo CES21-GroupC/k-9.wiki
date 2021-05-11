@@ -15,7 +15,8 @@ In the figures above we can see that when we press the send email button, a conf
 # Design of the fix. 
 
 # Source code files/Fix source code
-![image](https://user-images.githubusercontent.com/52453479/117745996-7e631200-b203-11eb-8f59-7acba58d88bf.png)
+![image](https://user-images.githubusercontent.com/52453479/117746176-e0237c00-b203-11eb-9d8f-f17bf89c3034.png)
+-Falta Pequeno texto
 
 # Submit the fix.
 -Falta
