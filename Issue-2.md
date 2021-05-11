@@ -6,8 +6,10 @@ The issue chosen to be fixed is available in the following [link](https://github
 To solve this issue, we would have to address these two requirements:
 * As a user, I want to be able to confirm before sending a new email so that I don't send the email by mistake.
 * As a user, I want to be able to confirm before responding to an email so that I don't send the email by mistake.
+
 ![Screenshot_1620696647](https://user-images.githubusercontent.com/52453479/117745047-a5204900-b201-11eb-80a6-27c126f69099.png)
 ![Screenshot_1620696652](https://user-images.githubusercontent.com/52453479/117745050-a6517600-b201-11eb-8d9e-7c2ff0628775.png)
+
 In the figures above we can see that when we press the send email button, a confirmation modal will appear. If the user selects yes, then the email will be sent otherwise, it will go back to the email body screen as he was before clicking the send button.
 
 # Design of the fix. 
