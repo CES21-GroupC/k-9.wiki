@@ -6,6 +6,7 @@ The issue chosen to be fixed is available in the following [link](https://github
 Currently, the k9 app has a long press feature in the headers email that copies to the smartphone clipboard the content of what the user clicks on. At the moment the gives the possibility to only copy the email address “From”, the email address (or addresses) “To” and “cc” addresses (if there are any) to the clipboard. So this issue intends to give the user another possibility beyond the current options to copy that is the possibility to also copy the email’s subject.
 
 ## Requirements
+To solve this issue, we would have to address these two requirements:
 * As a user, I want to be able to copy an email subject from my received emails so that I can use it to paste it elsewhere.
 * As a user, I want to be able to copy an email subject from my sent emails so that I can use it to paste it elsewhere.
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces3.png)
@@ -15,6 +16,8 @@ Currently, the k9 app has a long press feature in the headers email that copies 
 
 In the figures above we can observe that when we long-press the subject headers, a toast informs the user that the current subject content was copy to the clipboard’s smartphone and is available to the user to paste.
 
+## Design of the fix
+![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/UseCaseDiagram.png)
 
 ## Source code files/Fix source code 
 The changes to the source code to implement this feature were applied in the one file called MessageHeader.java. The path to finding this file is the following “\app\ui\legacy\src\main\java\com\fsck\k9\view”.
@@ -24,9 +27,6 @@ The changes to the source code to implement this feature were applied in the one
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces2.png)
 
 In the method onFinishInflate(), we can observe that there are already listeners for ‘Long Click’ for the other information present in an email’s header. So, another listener was added to this method in order to listen for the subject content. In the method that the listener overrides called onLongClick it was added another if statement. This if has a condition that is triggered when the long click happens in the R.id.subject that corresponds to the subject header on the layout XML. Within the if condition there is a call to another method (onAddSubjectToClipboard) with the subject content has a parameter of the function call. This method onAddSubjectToClipboard what thas is that set the subject text (received as a parameter) to be available on the smartphone’s clipboard. Also, there is a toast that becomes visible to the user with another method call to the method createMessageForSubject that basically appends the subject content to an informative message. 
-
-## Design of the fix
-![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/UseCaseDiagram.png)
 
 ## Submit the fix
 -Falta
