@@ -18,6 +18,7 @@ In the figures above we can observe that when we long-press the subject headers,
 
 ## Design of the fix
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/UseCaseDiagram.png)
+-Falta pequena descrição do diagram (alterar?)
 
 ## Source code files/Fix source code 
 The changes to the source code to implement this feature were applied in the one file called MessageHeader.java. The path to finding this file is the following “\app\ui\legacy\src\main\java\com\fsck\k9\view”.
