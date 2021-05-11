@@ -14,9 +14,12 @@ In the figures above we can see that when we press the send email button, a conf
 
 # Design of the fix
 ![Antes da resolução](https://user-images.githubusercontent.com/52453479/117747834-d18a9400-b206-11eb-9428-ad246074490e.png)
+
+These are the before-the-fix steps that each user needs to do before sending an email. As shown in the above diagram, the user needs to create the email by inserting the destination email, the email subject, the email body, and any attachments. After this, he only needs to click the send button.
+
 ![Depois da resolução](https://user-images.githubusercontent.com/52453479/117747739-a011c880-b206-11eb-97fd-b1b8e9665c9a.png)
 
--Falta Pequeno texto sobre os diagramas
+After solving the issue, the user needs to do the same steps as before, but this time there is an additional step of confirming before sending the email.
 
 # Source code files/Fix source code
 ![image](https://user-images.githubusercontent.com/52453479/117746176-e0237c00-b203-11eb-9d8f-f17bf89c3034.png)
