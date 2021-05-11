@@ -2,7 +2,7 @@
 ## Issue Description
 The issue chosen to be fixed is available in the following [link](https://github.com/k9mail/k-9/issues/5065) and the goal of the issue is for the user to be able to confirm before sending an email. This is because there are several reports of peopling miss tapping the send button when they want to touch in for example to add an attachment. There are several proposed solutions like require long-tapping, or displaying a swipe-to-send modal, or displaying a simple Yes/No modal. We decided to go with the simple Yes/No modal.
 
-## Requirements. 
+## Requirements
 To solve this issue, we would have to address these two requirements:
 * As a user, I want to be able to confirm before sending a new email so that I don't send the email by mistake.
 * As a user, I want to be able to confirm before responding to an email so that I don't send the email by mistake.
@@ -12,7 +12,10 @@ To solve this issue, we would have to address these two requirements:
 
 In the figures above we can see that when we press the send email button, a confirmation modal will appear. If the user selects yes, then the email will be sent otherwise, it will go back to the email body screen as he was before clicking the send button.
 
-# Design of the fix. 
+# Design of the fix
+![Antes da resolução](https://user-images.githubusercontent.com/52453479/117746973-41981a80-b205-11eb-9ba2-be40c1c2b697.png)
+![Depois da resolução](https://user-images.githubusercontent.com/52453479/117746975-41981a80-b205-11eb-9e6c-60984c332949.png)
+
 
 # Source code files/Fix source code
 ![image](https://user-images.githubusercontent.com/52453479/117746176-e0237c00-b203-11eb-9d8f-f17bf89c3034.png)
