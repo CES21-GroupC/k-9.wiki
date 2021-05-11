@@ -15,7 +15,7 @@ In the figures above we can see that when we press the send email button, a conf
 # Design of the fix
 ![Antes da resolução](https://user-images.githubusercontent.com/52453479/117746973-41981a80-b205-11eb-9ba2-be40c1c2b697.png)
 ![Depois da resolução](https://user-images.githubusercontent.com/52453479/117746975-41981a80-b205-11eb-9e6c-60984c332949.png)
-
+-Falta Pequeno texto sobre os diagramas
 
 # Source code files/Fix source code
 ![image](https://user-images.githubusercontent.com/52453479/117746176-e0237c00-b203-11eb-9d8f-f17bf89c3034.png)
