@@ -1,8 +1,10 @@
-# Issue
-Identify the issue, using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.
+# Feature: confirm before send [#5065](https://github.com/k9mail/k-9/issues/5065) 
+## Issue Description
+The issue chosen to be fixed is available in the following [link](https://github.com/k9mail/k-9/issues/5065) and the goal of the issue is for the user to be able to confirm before sending an email. This is because there are several reports of peopling miss tapping the send button when they want to touch in for example to add an attachment. There are several proposed solutions like require long-tapping, or displaying a swipe-to-send modal, or displaying a simple Yes/No modal. We decided to go with the simple Yes/No modal.
 
 # Requirements. 
-If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can describe it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.
+* As a user, I want to be able to confirm before sending a new email so that I don't send the email by mistake.
+* As a user, I want to be able to confirm before responding to an email so that I don't send the email by mistake.
 
 # Source code files. 
 List the names of the files and code fragments, directly and indirectly, involved with the issue.
