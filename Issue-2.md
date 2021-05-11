@@ -13,8 +13,9 @@ To solve this issue, we would have to address these two requirements:
 In the figures above we can see that when we press the send email button, a confirmation modal will appear. If the user selects yes, then the email will be sent otherwise, it will go back to the email body screen as he was before clicking the send button.
 
 # Design of the fix
-![Antes da resolução](https://user-images.githubusercontent.com/52453479/117746973-41981a80-b205-11eb-9ba2-be40c1c2b697.png)
-![Depois da resolução](https://user-images.githubusercontent.com/52453479/117746975-41981a80-b205-11eb-9e6c-60984c332949.png)
+![Antes da resolução](https://user-images.githubusercontent.com/52453479/117747741-a0aa5f00-b206-11eb-8e62-ca4266f12a78.png)
+![Depois da resolução](https://user-images.githubusercontent.com/52453479/117747739-a011c880-b206-11eb-97fd-b1b8e9665c9a.png)
+
 -Falta Pequeno texto sobre os diagramas
 
 # Source code files/Fix source code
