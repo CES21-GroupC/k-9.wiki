@@ -9,6 +9,8 @@ Currently, the k9 app has a long press feature in the headers email that copies 
 To solve this issue, we would have to address these two requirements:
 * As a user, I want to be able to copy an email subject from my received emails so that I can use it to paste it elsewhere.
 * As a user, I want to be able to copy an email subject from my sent emails so that I can use it to paste it elsewhere.
+
+
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces3.png)
 ![codefix1](https://github.com/CES21-GroupC/k-9/blob/copy_subject/ImagesIssue/ces4.png)
 
