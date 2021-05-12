@@ -19,7 +19,7 @@ In the figures above we can observe that when we long-press the subject headers,
 ## Design of the fix
 ![UseCases1](https://user-images.githubusercontent.com/52453479/117877923-15c87380-b29d-11eb-9e58-2b384bd007db.png)
 
-The above use case diagram shows the available user actions. Before the fix, after opening the email, the user could only long-press to copy to the clipboard the email address(es) "Grom", email address(es) "To" and email address(es) "CC". After the solution, he can also copy the subject.
+The above use case diagram shows the available user actions. Before the fix, after opening the email, the user could only long-press to copy to the clipboard the email address(es) "From", email address(es) "To" and email address(es) "CC". After the solution, he can also copy the subject.
 
 ## Source code files/Fix source code 
 The changes to the source code to implement this feature were applied in the one file called MessageHeader.java. The path to finding this file is the following “\app\ui\legacy\src\main\java\com\fsck\k9\view”.
