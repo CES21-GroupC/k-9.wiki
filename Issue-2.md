@@ -27,4 +27,4 @@ After solving the issue, the user needs to do the same steps as before, but this
 It is possible to see that the solution is simple as it gets. We looked in the code where the email was being send and replace that code with a dialog. The file was "src\main\java\com\fsck\k9\activity\MessageCompose.java" and in line 991 there was and call to a function to check the email before sending it. We replaced that with the dialog, and if the user clicks yes, then it will send otherwise, it will cancel and close the dialog.
 
 # Submit the fix.
-After finishing the fix, it was tested in an android emulator the solution and afterward it was published the #Falta Pull Request.
+After finishing the fix, it was tested in an android emulator the solution and afterward it was published a pull request ([#5297](https://github.com/k9mail/k-9/pull/5297))
