@@ -33,4 +33,15 @@ The changes to the source code to implement this feature were applied in the one
 In the method onFinishInflate(), we can observe that there are already listeners for ‘Long Click’ for the other information present in an email’s header. So, another listener was added to this method in order to listen for the subject content. In the method that the listener overrides called onLongClick it was added another if statement. This if has a condition that is triggered when the long click happens in the R.id.subject that corresponds to the subject header on the layout XML. Within the if condition there is a call to another method (onAddSubjectToClipboard) with the subject content has a parameter of the function call. This method onAddSubjectToClipboard what thas is that set the subject text (received as a parameter) to be available on the smartphone’s clipboard. Also, there is a toast that becomes visible to the user with another method call to the method createMessageForSubject that basically appends the subject content to an informative message. 
 
 ## Submit the fix
-After finishing the fix, it was tested in an android emulator the solution. Afterward it was published the pull request ([#5296](https://github.com/k9mail/k-9/pull/5296)) that currently is open and waiting for approval.
+After finishing the fix, it was tested in an android emulator the solution. Afterward it was published the pull request ([#5296](https://github.com/k9mail/k-9/pull/5296)) that currently is open and waiting for approval. 
+
+The pull request submitted received a quick reply from the maintainer with some details to fix the pull request commit. 
+
+![](https://github.com/CES21-GroupC/k-9/blob/doc_images/ImagesIssue/pullv1.png)
+
+The method that we previously implemented not always returned the value (mMessage.getSubject()) is not always returning the value that is displayed as subject, so we used mSubjectView.getText().toString() instead as the maintainer mentioned in the reply to the pull request.
+
+
+![](https://github.com/CES21-GroupC/k-9/blob/doc_images/ImagesIssue/pullv2.png)
+
+Additionally we modified the message that goes along with the toast, and that message is added in the strings resources.
