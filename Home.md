@@ -20,3 +20,10 @@ After starting with some FreeCodeCamp issues and after spending a lot of time we
 
 ## 3rd Delivery - Project Maintainability Status
 
+## 
+
+David Mata - up202003557
+João Nuno Ferreira - up202000059
+João Costa - 
+
+
