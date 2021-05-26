@@ -18,7 +18,7 @@ After starting with some FreeCodeCamp issues and after spending a lot of time we
 * [Issue 1](https://github.com/CES21-GroupC/k-9/wiki/Issue-1)
 * [Issue 2](https://github.com/CES21-GroupC/k-9/wiki/Issue-2)
 
-## 3rd Delivery - Project Maintainability Status
+## 3rd Delivery - [Project Maintainability Status](https://github.com/CES21-GroupC/k-9/wiki/Project-Maintainability-Status)
 
 ## 
 
