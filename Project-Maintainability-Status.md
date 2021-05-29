@@ -1,4 +1,4 @@
-On this page, we will give a brief insight into the maintainability status of K-9. We decided to use a 6-scaled rating (A to F). We chose # categories for this evaluation.
+On this page, we will give a brief insight into the maintainability status of K-9. We decided to use a 6-scaled rating (A to F). We chose 6 categories for this evaluation.
 
 | Work to be done  |  Effort  | Reasoning |
 | ------------------- | ------------------- | ------------------- |
